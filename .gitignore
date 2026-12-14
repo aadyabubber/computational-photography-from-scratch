@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# large videos are not committed (see 05_pinspeck_camera)
+*.mov
+*.avi
+*.mp4
